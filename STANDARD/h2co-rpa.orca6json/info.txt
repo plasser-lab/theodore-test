@@ -1,0 +1,4 @@
+Formaldehyde, B3LYP/def2-SVP, RPA (TDA false) with 4 roots, ORCA 6.1.1.
+job.json was written by orca_2json (default configuration).
+orca_2json stores X+Y and X-Y of each RPA root as two roots with the same IRoot,
+so TheoDORE has to stop with an error (rtype='orca_json').
